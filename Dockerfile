@@ -24,7 +24,6 @@ ENV NEXT_PUBLIC_SOCKET_URL=http://localhost:4000
 
 COPY --from=builder /app/package.json /app/package-lock.json ./
 COPY --from=builder /app/.next ./.next
-COPY --from=builder /app/public ./public
 COPY --from=builder /app/node_modules ./node_modules
 COPY --from=builder /app/server ./server
 COPY --from=builder /app/next.config.ts ./
