@@ -27,6 +27,7 @@ COPY --from=builder /app/.next ./.next
 COPY --from=builder /app/node_modules ./node_modules
 COPY --from=builder /app/server ./server
 COPY --from=builder /app/next.config.ts ./
+COPY --from=builder /app/server.ts ./server.ts
 
 EXPOSE 3000
 EXPOSE 4000
