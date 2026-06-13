@@ -31,4 +31,4 @@ COPY --from=builder /app/next.config.ts ./
 EXPOSE 3000
 EXPOSE 4000
 
-CMD ["sh", "-c", "npm run server & npm start"]
+CMD ["sh", "-c", "npm start"]
